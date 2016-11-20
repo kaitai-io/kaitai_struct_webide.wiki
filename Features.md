@@ -1,4 +1,4 @@
-This page is about the features of the Kaitai WebIDE. If are interested in what Kaitai is and/or like to learn more about the .ksy file format visit [kaitai.io](http://kaitai.io/)
+This page is about the features of the Kaitai WebIDE. If you are interested in what Kaitai is and/or like to learn more about the .ksy file format please visit [kaitai.io](http://kaitai.io/)
 
 You can make new feature suggestions [on the issues page](https://github.com/koczkatamas/kaitai_struct_webide/issues). (But please check the existing issues before, especially [the wishlist](https://github.com/koczkatamas/kaitai_struct_webide/issues/2))
 
