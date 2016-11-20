@@ -1,3 +1,13 @@
+# File tree
+
+It supports basic features you would expect from a file store: you can upload, download, move, rename (F2), delete files and folders.
+
+There are two main nodes:
+ - `kaitai.io` is a read-only repository of samples and formats ([you can send pull requests here](https://github.com/kaitai-io/kaitai_struct_formats))
+ - `Local storage` is your browser's storage, your files will be stored here, make sure you make backup from time to time (as we are NOT storing your files on any server)
+
+You can access some more advanced functionality only from here, for example the parser code generator (see below).
+
 # Field selection
 
 If you select an object or field in the tree view then the underlying bytes will be selected in the hex view and vica versa:
