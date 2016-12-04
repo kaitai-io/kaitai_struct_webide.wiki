@@ -7,12 +7,27 @@ Github: https://github.com/ajaxorg/ace
 
 License: BSD-3-Clause (https://raw.githubusercontent.com/ajaxorg/ace/master/LICENSE)
 
+## BigInteger.js
+Github: https://github.com/peterolson/BigInteger.js
+
+License: Unlicense (https://raw.githubusercontent.com/peterolson/BigInteger.js/master/LICENSE)
+
 ## Bootstrap
 Website: http://getbootstrap.com/
 
 Github: https://github.com/twbs/bootstrap
 
 License: MIT (https://raw.githubusercontent.com/twbs/bootstrap/master/LICENSE)
+
+## bowser
+Github: https://github.com/ded/bowser
+
+License: MIT (https://raw.githubusercontent.com/ded/bowser/master/LICENSE)
+
+## date.format
+Github: https://github.com/jacwright/date.format
+
+License: MIT (https://raw.githubusercontent.com/jacwright/date.format/master/LICENSE)
 
 ## GoldenLayout
 Website: https://www.golden-layout.com/
@@ -57,26 +72,6 @@ Github: https://github.com/kaitai-io/kaitai_struct_javascript_runtime
 
 License: Apache-2.0 (https://raw.githubusercontent.com/kaitai-io/kaitai_struct_javascript_runtime/master/LICENSE)
 
-## text-encoding
-Github: https://github.com/inexorabletash/text-encoding
-
-License: Unlicense (https://raw.githubusercontent.com/inexorabletash/text-encoding/master/LICENSE.md)
-
-## BigInteger.js
-Github: https://github.com/peterolson/BigInteger.js
-
-License: Unlicense (https://raw.githubusercontent.com/peterolson/BigInteger.js/master/LICENSE)
-
-## bowser
-Github: https://github.com/ded/bowser
-
-License: MIT (https://raw.githubusercontent.com/ded/bowser/master/LICENSE)
-
-## date.format
-Github: https://github.com/jacwright/date.format
-
-License: MIT (https://raw.githubusercontent.com/jacwright/date.format/master/LICENSE)
-
 ## localForage
 Github: https://github.com/localForage/localForage
 
@@ -86,6 +81,11 @@ License: Apache 2.0 (https://raw.githubusercontent.com/localForage/localForage/m
 Github: https://github.com/floatdrop/require-from-string
 
 License: MIT (https://raw.githubusercontent.com/floatdrop/require-from-string/master/license)
+
+## text-encoding
+Github: https://github.com/inexorabletash/text-encoding
+
+License: Unlicense (https://raw.githubusercontent.com/inexorabletash/text-encoding/master/LICENSE.md)
 
 ## DefinitelyTyped
 Github: https://github.com/DefinitelyTyped/DefinitelyTyped
