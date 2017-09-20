@@ -56,17 +56,17 @@ The WebIDE uses the awesome [Ace (Ajax.org Cloud9) Editor](https://ace.c9.io/), 
 
 For large projects, folding all nodes can be really helpful ("Fold all" => Windows: Alt-0, OSX: Command-Option-0).
 
+[[https://github.com/kaitai-io/kaitai_struct_webide_docs/blob/master/wiki/features/fold-all.png|alt=Folded ksy viewer]]
+
 # WebIDE representation
 
 You can use the `-webide-representation` attribute to show a quick overview of your objects.
-
-[[https://github.com/kaitai-io/kaitai_struct_webide_docs/blob/master/wiki/features/fold-all.png|alt=Folded ksy viewer]]
 
 Here is an example what I am talking about:
 
 [[https://github.com/kaitai-io/kaitai_struct_webide_docs/blob/master/wiki/features/webide-representation.png|alt=webide-representation example]]
 
-The (Mach-O file format)[https://github.com/kaitai-io/kaitai_struct_formats/blob/master/executable/mach_o.ksy] is a great example to get some ideas from.
+The [Mach-O file format](https://github.com/kaitai-io/kaitai_struct_formats/blob/master/executable/mach_o.ksy) is a great example to get some ideas from.
 
 You can use `:dec` to format your property as a decimal number, or `:hex` to format as hexadecimal (although it's the default setting). You can also use custom separator for arrays with `:sep=,`. Or format byte arrays as strings with `:str`.
 
@@ -82,7 +82,7 @@ In the future we will probably change the parsing behavior of value instances: t
 
 Currently the opaque type support is _really_ rudimentary, but for the braves here is a guide how to use it:
 
- - Use the (development version of the WebIDE)[https://ide.kaitai.io/devel] (until v0.8)
+ - Use the [development version of the WebIDE](https://ide.kaitai.io/devel) (until v0.8)
  - Open the Developer Tools (usually F12 or Ctrl+Shift+I)
  - Insert your custom type the following way:
 ```javascript
