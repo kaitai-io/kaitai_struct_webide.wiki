@@ -68,9 +68,9 @@ Here is an example what I am talking about:
 
 The [Mach-O file format](https://github.com/kaitai-io/kaitai_struct_formats/blob/master/executable/mach_o.ksy) is a great example to get some ideas from.
 
-You can use `:dec` to format your property as a decimal number, or `:hex` to format as hexadecimal (although it's the default setting). You can also use custom separator for arrays with `:sep=,`. Or format byte arrays as strings with `:str`.
+You can use `:dec` to format your property as a decimal number, or `:hex` to format as hexadecimal (although it's the default setting). You can also use custom separator for arrays with `:sep=,` or format byte arrays as strings with `:str`.
 
-# Instance eager parsing
+# Eager instance parsing
 
 Instances are parsed lazily by default, but you can change this behavior, if you add `-webide-parsing-mode: eager` to your instance description.
 
@@ -82,7 +82,7 @@ In the future we will probably change the parsing behavior of value instances: t
 
 Currently the opaque type support is _really_ rudimentary, but for the braves here is a guide how to use it:
 
- - Use the [development version of the WebIDE](https://ide.kaitai.io/devel) (until v0.8)
+ - Use the [development version of the WebIDE](https://ide.kaitai.io/devel) (at least until v0.8 is released)
  - Open the Developer Tools (usually F12 or Ctrl+Shift+I)
  - Insert your custom type the following way:
 ```javascript
