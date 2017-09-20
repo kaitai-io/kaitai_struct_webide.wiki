@@ -1,4 +1,4 @@
-This page is about the features of the Kaitai WebIDE. If you are interested in what Kaitai is and/or like to learn more about the .ksy file format please visit [kaitai.io](kaitai.io) and [Kaitai wiki](https://github.com/kaitai-io/kaitai_struct/wiki/File-description) (use the right-hand menu).
+This page is about the features of the Kaitai WebIDE. If you are interested in what Kaitai is and/or like to learn more about the .ksy file format please visit [kaitai.io](https://kaitai.io/) or the [User Guide](http://doc.kaitai.io/user_guide.html).
 
 You can make new feature suggestions [on the issues page](https://github.com/kaitai-io/kaitai_struct_webide/issues). (But please check the existing issues before, especially [the wishlist](https://github.com/kaitai-io/kaitai_struct_webide/issues/2))
 
