@@ -1,6 +1,6 @@
 This page is about the features of the Kaitai WebIDE. If you are interested in what Kaitai is and/or like to learn more about the .ksy file format please visit [kaitai.io](kaitai.io) and [Kaitai wiki](https://github.com/kaitai-io/kaitai_struct/wiki/File-description) (use the right-hand menu).
 
-You can make new feature suggestions [on the issues page](https://github.com/koczkatamas/kaitai_struct_webide/issues). (But please check the existing issues before, especially [the wishlist](https://github.com/koczkatamas/kaitai_struct_webide/issues/2))
+You can make new feature suggestions [on the issues page](https://github.com/kaitai-io/kaitai_struct_webide/issues). (But please check the existing issues before, especially [the wishlist](https://github.com/kaitai-io/kaitai_struct_webide/issues/2))
 
 # File tree
 
