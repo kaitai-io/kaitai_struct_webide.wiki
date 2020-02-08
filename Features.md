@@ -72,9 +72,9 @@ You can use `:dec` to format your property as a decimal number, or `:hex` to for
 
 # Eager instance parsing
 
-Instances are parsed lazily by default, but you can change this behavior, if you add `-webide-parsing-mode: eager` to your instance description.
+Instances are parsed lazily by default, but you can change this behavior, if you add `-webide-parse-mode: eager` to your instance description.
 
-In the future we will probably change the parsing behavior of value instances: they will be parsed eagerly by default (`-webide-parsing-mode: lazy` will make them lazy again).
+In the future we will probably change the parsing behavior of value instances: they will be parsed eagerly by default (`-webide-parse-mode: lazy` will make them lazy again).
 
 [[https://github.com/kaitai-io/kaitai_struct_webide_docs/blob/master/wiki/features/lazy_eager.png|alt=webide-parsing-mode example]]
 
