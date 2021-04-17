@@ -82,7 +82,6 @@ In the future we will probably change the parsing behavior of value instances: t
 
 Currently the opaque type support is _really_ rudimentary, but for the braves here is a guide how to use it:
 
- - Use the [development version of the WebIDE](https://ide.kaitai.io/devel) (at least until v0.8 is released)
  - Open the Developer Tools (usually F12 or Ctrl+Shift+I)
  - Insert your custom type the following way:
 ```javascript
