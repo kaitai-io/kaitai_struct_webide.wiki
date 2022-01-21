@@ -10,7 +10,7 @@ There are two main nodes:
  - `kaitai.io` is a read-only repository of samples and formats ([you can send pull requests here](https://github.com/kaitai-io/kaitai_struct_formats))
  - `Local storage` is your browser's storage, your files will be stored here, make sure you make backup from time to time (as we are NOT storing your files on any server)
 
-[[https://github.com/kaitai-io/kaitai_struct_webide/blob/master/docs/feature_filetree.gif|alt=Screencast of file tree]]
+<img src="https://github.com/kaitai-io/kaitai_struct_webide/raw/master/docs/feature_filetree.gif" alt="Screencast of file tree" width="840" height="577">
 
 You can access some more advanced functionality only from here, for example the parser code generator (see below).
 
@@ -18,37 +18,37 @@ You can access some more advanced functionality only from here, for example the 
 
 If you select an object or field in the tree view then the underlying bytes will be selected in the hex view and vica versa:
 
-[[https://github.com/kaitai-io/kaitai_struct_webide/blob/master/docs/feature_field_selection.gif|alt=Screencast of field selection feature]]
+<img src="https://github.com/kaitai-io/kaitai_struct_webide/raw/master/docs/feature_field_selection.gif" alt="Screencast of field selection feature" width="1004" height="411">
 
 # Generate file parser for your favorite language
 
 By right-clicking on any .ksy file in the file browser you can generate parser code for various languages: C++ (STL), C#, Graphviz, Java, Javascript, Perl, PHP, Python, Ruby.
 
-[[https://github.com/kaitai-io/kaitai_struct_webide/blob/master/docs/feature_generate_parser.gif|alt=Generate parser feature]]
+<img src="https://github.com/kaitai-io/kaitai_struct_webide/raw/master/docs/feature_generate_parser.gif" alt="Generate parser feature" width="933" height="559">
 
 # Converter
 
 Converts bytes to signed / unsigned, little / big endian integer representations, float, double, shows data in various string encodings (ASCII, UTF-8, UTF-16).
 
-[[https://github.com/kaitai-io/kaitai_struct_webide/blob/master/docs/feature_converter.gif|alt=Converter feature]]
+<img src="https://github.com/kaitai-io/kaitai_struct_webide/raw/master/docs/feature_converter.gif" alt="Converter feature" width="592" height="457">
 
 # Save bytes from hex view
 
 By right-clicking in hex view and selecting "Download" in the popup menu you can save the selected bytes as a binary file:
 
-[[https://github.com/kaitai-io/kaitai_struct_webide/blob/master/docs/feature_hexviewer_save.gif|alt=Screencast hex view byte save feature]]
+<img src="https://github.com/kaitai-io/kaitai_struct_webide/raw/master/docs/feature_hexviewer_save.gif" alt="Screencast hex view byte save feature" width="607" height="277">
 
 You can also drag and drop back this partial file to further inspection.
 
 # Drag & drop files directly into editor
 
-[[https://github.com/kaitai-io/kaitai_struct_webide/blob/master/docs/feature_drag_and_drop.gif|alt=Drag & drop feature]]
+<img src="https://github.com/kaitai-io/kaitai_struct_webide/raw/master/docs/feature_drag_and_drop.gif" alt="Drag & drop feature" width="1067" height="598">
 
 # Debugging
 
 By adding `debugger;` into the generated code in the `JS code (debug)` tab and pressing `Ctrl+Enter`, you can break the parsing process at various points and make further inspections, access parsing state variables, etc:
 
-[[https://github.com/kaitai-io/kaitai_struct_webide/blob/master/docs/feature_debugging.gif|alt=Debugging feature]]
+<img src="https://github.com/kaitai-io/kaitai_struct_webide/raw/master/docs/feature_debugging.gif" alt="Debugging feature" width="1158" height="771">
 
 # Hotkeys
 
@@ -56,7 +56,7 @@ The WebIDE uses the awesome [Ace (Ajax.org Cloud9) Editor](https://ace.c9.io/), 
 
 For large projects, folding all nodes can be really helpful ("Fold all" => Windows: Alt-0, OSX: Command-Option-0).
 
-[[https://github.com/kaitai-io/kaitai_struct_webide_docs/blob/master/wiki/features/fold-all.png|alt=Folded ksy viewer]]
+<img src="https://github.com/kaitai-io/kaitai_struct_webide_docs/raw/master/wiki/features/fold-all.png" alt="Folded ksy viewer" width="642" height="387">
 
 # WebIDE representation
 
@@ -64,7 +64,7 @@ You can use the `-webide-representation` attribute to show a quick overview of y
 
 Here is an example what I am talking about:
 
-[[https://github.com/kaitai-io/kaitai_struct_webide_docs/blob/master/wiki/features/webide-representation.png|alt=webide-representation example]]
+<img src="https://github.com/kaitai-io/kaitai_struct_webide_docs/raw/master/wiki/features/webide-representation.png" alt="-webide-representation example" width="746" height="535">
 
 The [Mach-O file format](https://github.com/kaitai-io/kaitai_struct_formats/blob/master/executable/mach_o.ksy) is a great example to get some ideas from.
 
@@ -76,7 +76,7 @@ Instances are parsed lazily by default, but you can change this behavior, if you
 
 In the future we will probably change the parsing behavior of value instances: they will be parsed eagerly by default (`-webide-parse-mode: lazy` will make them lazy again).
 
-[[https://github.com/kaitai-io/kaitai_struct_webide_docs/blob/master/wiki/features/lazy_eager.png|alt=webide-parsing-mode example]]
+<img src="https://github.com/kaitai-io/kaitai_struct_webide_docs/raw/master/wiki/features/lazy_eager.png" alt="-webide-parse-mode example" width="328" height="300">
 
 # Opaque type support
 
@@ -99,4 +99,4 @@ this.TestType = TestType;`);
 
 You should get something like this:
 
-[[https://github.com/kaitai-io/kaitai_struct_webide_docs/blob/master/wiki/features/opaque-types.png|alt=Opaque types usage]]
+<img src="https://github.com/kaitai-io/kaitai_struct_webide_docs/raw/master/wiki/features/opaque-types.png" alt="Opaque types usage" width="985" height="555">
