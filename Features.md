@@ -18,13 +18,13 @@ You can access some more advanced functionality only from here, for example the 
 
 If you select an object or field in the tree view then the underlying bytes will be selected in the hex view and vica versa:
 
-<img src="https://github.com/kaitai-io/kaitai_struct_webide/raw/master/docs/feature_field_selection.gif" alt="Screencast of field selection feature" width="1004" height="411">
+<img src="https://github.com/kaitai-io/kaitai_struct_webide/raw/master/docs/feature_field_selection.gif" alt="Screencast of field selection feature" width="896" height="367">
 
 # Generate file parser for your favorite language
 
 By right-clicking on any .ksy file in the file browser you can generate parser code for various languages: C++ (STL), C#, Graphviz, Java, Javascript, Perl, PHP, Python, Ruby.
 
-<img src="https://github.com/kaitai-io/kaitai_struct_webide/raw/master/docs/feature_generate_parser.gif" alt="Generate parser feature" width="933" height="559">
+<img src="https://github.com/kaitai-io/kaitai_struct_webide/raw/master/docs/feature_generate_parser.gif" alt="Generate parser feature" width="896" height="537">
 
 # Converter
 
@@ -42,13 +42,13 @@ You can also drag and drop back this partial file to further inspection.
 
 # Drag & drop files directly into editor
 
-<img src="https://github.com/kaitai-io/kaitai_struct_webide/raw/master/docs/feature_drag_and_drop.gif" alt="Drag & drop feature" width="1067" height="598">
+<img src="https://github.com/kaitai-io/kaitai_struct_webide/raw/master/docs/feature_drag_and_drop.gif" alt="Drag &amp; drop feature" width="896" height="502">
 
 # Debugging
 
 By adding `debugger;` into the generated code in the `JS code (debug)` tab and pressing `Ctrl+Enter`, you can break the parsing process at various points and make further inspections, access parsing state variables, etc:
 
-<img src="https://github.com/kaitai-io/kaitai_struct_webide/raw/master/docs/feature_debugging.gif" alt="Debugging feature" width="1158" height="771">
+<img src="https://github.com/kaitai-io/kaitai_struct_webide/raw/master/docs/feature_debugging.gif" alt="Debugging feature" width="896" height="597">
 
 # Hotkeys
 
@@ -99,4 +99,4 @@ this.TestType = TestType;`);
 
 You should get something like this:
 
-<img src="https://github.com/kaitai-io/kaitai_struct_webide_docs/raw/master/wiki/features/opaque-types.png" alt="Opaque types usage" width="985" height="555">
+<img src="https://github.com/kaitai-io/kaitai_struct_webide_docs/raw/master/wiki/features/opaque-types.png" alt="Opaque types usage" width="896" height="505">
