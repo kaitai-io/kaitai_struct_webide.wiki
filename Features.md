@@ -22,7 +22,7 @@ If you select an object or field in the tree view then the underlying bytes will
 
 # Generate file parser for your favorite language
 
-By right-clicking on any .ksy file in the file browser you can generate parser code for various languages: C++ (STL), C#, Graphviz, Java, Javascript, Perl, PHP, Python, Ruby.
+By right-clicking on any .ksy file in the file browser you can generate parser code for various languages: C++ (STL), C#, Go, Graphviz, Java, JavaScript, Lua, Nim, Perl, PHP, Python, Ruby.
 
 <img src="https://github.com/kaitai-io/kaitai_struct_webide/raw/master/docs/feature_generate_parser.gif" alt="Generate parser feature" width="896" height="537">
 
